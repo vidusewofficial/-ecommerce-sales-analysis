@@ -1,0 +1,25 @@
+# Dashboard theme: dark navy and purple.
+[theme]
+base = "dark"
+primaryColor = "#7c4dff"
+backgroundColor = "#080b1f"
+secondaryBackgroundColor = "#141839"
+textColor = "#f1f0ff"
+linkColor = "#b9a5ff"
+borderColor = "#2a2f5e"
+baseRadius = "12px"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+paddingTop = "1rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#8b5cf6", "#0ea5e9", "#10b981", "#d97706", "#e0559b"]
+
+[theme.sidebar]
+backgroundColor = "#15123a"
+secondaryBackgroundColor = "#241d5c"
+textColor = "#f1f0ff"
+borderColor = "#332b70"
+primaryColor = "#7c4dff"
+linkColor = "#b9a5ff"

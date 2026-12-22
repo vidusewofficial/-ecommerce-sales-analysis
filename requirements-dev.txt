@@ -1,0 +1,4 @@
+# Everything in requirements.txt, plus tools used only on your own computer.
+-r requirements.txt
+notebook==7.7.0
+pytest==9.2.0

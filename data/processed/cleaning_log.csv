@@ -1,0 +1,6 @@
+step,rows_removed,value_removed,rows_left
+Remove exact duplicate rows,5268,21740.98,536641
+Move cancelled lines to their own file,9251,-893979.73,527390
+Remove zero or negative quantity or price,2512,-22124.12,524878
+Remove sales that were later cancelled in full,2895,454146.26,521983
+"Remove postage, fees and adjustments",2233,363882.62,519750

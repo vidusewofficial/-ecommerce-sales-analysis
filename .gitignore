@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Virtual environment (large, and recreated from requirements.txt) ---
+.venv/
+venv/
+
+# --- Raw data (re-downloaded with: python -m src.download_data) ---
+# Ignore everything in data/raw except .gitkeep, which keeps the folder in Git.
+data/raw/*
+!data/raw/.gitkeep
+
+# --- Secrets: never publish these ---
+.env
+.streamlit/secrets.toml
+
+# --- Editor and operating system files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Test and code-check caches ---
+.pytest_cache/
+.ruff_cache/
