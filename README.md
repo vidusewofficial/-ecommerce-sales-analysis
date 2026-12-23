@@ -2,7 +2,7 @@
 
 An end-to-end data science project: it cleans 541,909 real retail transactions, analyses sales and customers, and presents the results in an interactive six-page dashboard.
 
-**Live dashboard:** _add your Streamlit link here after deployment_
+**Live dashboard:** https://ecommerce-sales-analysis-vidusew.streamlit.app/
 
 ![Executive Overview](assets/screenshots/overview.png)
 
